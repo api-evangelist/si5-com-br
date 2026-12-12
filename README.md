@@ -66,7 +66,7 @@
 
 SI5 provides a suite of cloud-based tools for Brazilian retailers, including the SI5 Central integration platform, SI5 Estoque inventory app, and SI5 Global product catalog API. It enables ERP systems to exchange fiscal XMLs, synchronize stock, and access product data such as NCM, CEST, and images via a public JSON API. The platform also offers audit features for tax compliance and integrates with Brazil’s SEFAZ system. SI5 aims to streamline commercial management for merchants across inventory, finance, and fiscal reporting.
 
-**Areas:** Retail · ERP · Inventory · TaxCompliance · Brazil
+**Areas:** Retail · ERP · Inventory · Tax Compliance · Brazil
 
 ## SI5 on APIs.io
 
@@ -74,16 +74,42 @@ Everything profiled for SI5 is published on APIs.io rather than in this reposito
 
 ### APIs (1)
 
-- [SI5 Global API](https://apis.io/apis/si5-com-br/si5-global-api/) — Public JSON API for product data, NCM, CEST and images, requiring a Bearer token. Base URL https://global.si5.com.br/api.
+- [SI5 Products API](https://apis.io/apis/si5-com-br/si5-com-br-products-api/) — Product lookup and search
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [SI5 Agentic Access](https://apis.io/agentic-access/si5-com-br/si5-com-br-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [Produto](https://apis.io/schemas/si5-com-br/si5-com-br-produto/)
+- [ProdutoDetalhe](https://apis.io/schemas/si5-com-br/si5-com-br-produto-detalhe/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Si5 Com Br Context](https://apis.io/jsonld/si5-com-br/si5-com-br-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SI5 API Rules](https://apis.io/rules/si5-com-br/si5-com-br-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [SI5 Authentication](https://apis.io/security/si5-com-br/si5-com-br-authentication/)
 - [SI5 Domain Security](https://apis.io/security/si5-com-br/si5-com-br-domain-security/)
 
 ## Where to find this API
@@ -97,25 +123,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 16.5** — emerging · rubric 0.27.0 · scored 2026-11-24
+**Kin Score 15.0** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
+| Discoverability | 73.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 19.0 |
-| Access clarity | 34.2 |
+| Access clarity | 27.7 |
 
-**Agent readiness 3.1** — human-only
+**Agent readiness 0.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -134,8 +160,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 3.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/si5-com-br/](https://apis.io/providers/si5-com-br/).
 
